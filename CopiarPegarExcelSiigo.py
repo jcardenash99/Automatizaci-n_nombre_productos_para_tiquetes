@@ -75,7 +75,7 @@ def click_en(x: int, y: int, veces: int = 1):
 POS_PEGAR_CODIGO = (414, 448)   # Posición en Siigo donde se pega el código
 POS_COPIAR_TEXTO = (230, 448)   # Posición en Siigo donde se copia el texto resultante
 
-ESPERA_CORTA = 1
+ESPERA_CORTA = 1.5
 ESPERA_CAMBIO_VENTANA = 0.4     # Espera tras Alt+Tab, para que la ventana tome el foco
 
 pyautogui.FAILSAFE = True
